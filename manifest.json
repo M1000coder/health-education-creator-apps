@@ -1,0 +1,649 @@
+{
+  "name": "Wave 5 — Health · Education · Creator · Productivity · Accessibility",
+  "count": 40,
+  "licence": "MIT",
+  "offline": true,
+  "anonymised": true,
+  "apps": [
+    {
+      "n": 1,
+      "slug": "breathpace",
+      "name": "BreathPace",
+      "category": "Health · Breathing",
+      "tagline": "Guided breathing patterns with exact phase timing — box, 4-7-8, coherent breathing or your own rhythm.",
+      "file": "apps/01-breathpace.html",
+      "storage_key": "wave5-breathpace",
+      "optional_api": null,
+      "features": [
+        "Phase-by-phase schedule (inhale / hold / exhale / hold)",
+        "Breaths-per-minute and total session time",
+        "Animated pacer you can follow with sound cues",
+        "Session snapshots saved locally"
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "posturebreak",
+      "name": "PostureBreak",
+      "category": "Health · Ergonomics",
+      "tagline": "Turn a long desk day into a realistic break schedule with posture resets and movement snacks.",
+      "file": "apps/02-posturebreak.html",
+      "storage_key": "wave5-posturebreak",
+      "optional_api": null,
+      "features": [
+        "Break timetable from your start time",
+        "Movement minutes vs sitting minutes",
+        "Rotating posture-reset suggestions",
+        "Printable schedule"
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "eyerest",
+      "name": "EyeRest 20-20-20",
+      "category": "Health · Eyes",
+      "tagline": "The 20-20-20 rule made practical: plan screen breaks, distance targets and blink resets for your day.",
+      "file": "apps/03-eyerest.html",
+      "storage_key": "wave5-eyerest",
+      "optional_api": null,
+      "features": [
+        "Break count for your screen day",
+        "20-second countdown timer",
+        "Distance and lighting checklist",
+        "Strain self-check log (not a diagnosis)"
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "circadianlight",
+      "name": "Circadian Light",
+      "category": "Health · Sleep rhythm",
+      "tagline": "Plan daylight, dimming, caffeine cutoff and wind-down around your wake and sleep times.",
+      "file": "apps/04-circadianlight.html",
+      "storage_key": "wave5-circadianlight",
+      "optional_api": null,
+      "features": [
+        "Morning light window from wake time",
+        "Evening dim + wind-down anchors",
+        "Caffeine cutoff estimate",
+        "Sleep-duration check against your target"
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "strengthprogression",
+      "name": "Strength Progression",
+      "category": "Health · Training",
+      "tagline": "Estimate your one-rep max, get exact percentage loads and a sensible next-session target with plate maths.",
+      "file": "apps/05-strengthprogression.html",
+      "storage_key": "wave5-strengthprogression",
+      "optional_api": null,
+      "features": [
+        "Epley + Brzycki 1RM estimates side by side",
+        "Percentage load table (50–95%)",
+        "Next-session progression with plate rounding",
+        "Warm-up ramp generator"
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "mobilityflow",
+      "name": "Mobility Flow",
+      "category": "Health · Mobility",
+      "tagline": "Score how each joint feels today and get a time-boxed mobility routine weighted toward the stiffest areas.",
+      "file": "apps/06-mobilityflow.html",
+      "storage_key": "wave5-mobilityflow",
+      "optional_api": null,
+      "features": [
+        "Deficit-weighted time allocation",
+        "Per-joint drill suggestions",
+        "Session total that fits your minutes",
+        "Before/after score snapshots"
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "nutritionlabel",
+      "name": "Nutrition Label Decoder",
+      "category": "Health · Food labels",
+      "tagline": "Decode a packaged-food label with a transparent points system, allergen scan and optional barcode lookup.",
+      "file": "apps/07-nutritionlabel.html",
+      "storage_key": "wave5-nutritionlabel",
+      "optional_api": "Open Food Facts (ODbL, click-only)",
+      "features": [
+        "Transparent per-100g scoring (you see every point)",
+        "Allergen keyword scan of ingredients",
+        "Optional Open Food Facts barcode lookup (click-only)",
+        "Works fully offline with manual entry"
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "caregiverrelay",
+      "name": "Caregiver Relay",
+      "category": "Health · Caregivers",
+      "tagline": "Share the load: map weekly care tasks, split them fairly between helpers and protect respite time.",
+      "file": "apps/08-caregiverrelay.html",
+      "storage_key": "wave5-caregiverrelay",
+      "optional_api": null,
+      "features": [
+        "Weekly care-hours total and fair split",
+        "Respite gap calculation",
+        "Self-check for overload signals",
+        "Printable relay plan for the fridge"
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "proofsteps",
+      "name": "ProofSteps Logic",
+      "category": "Education · Logic",
+      "tagline": "Type a logic expression and get its full truth table, tautology check and plain-English reading.",
+      "file": "apps/09-proofsteps.html",
+      "storage_key": "wave5-proofsteps",
+      "optional_api": null,
+      "features": [
+        "Real expression parser (! & | -> <->, parentheses)",
+        "Full truth table up to 4 variables",
+        "Tautology / contradiction / contingent verdict",
+        "Copy-ready table for homework"
+      ]
+    },
+    {
+      "n": 10,
+      "slug": "statslab",
+      "name": "StatsLab",
+      "category": "Education · Statistics",
+      "tagline": "Paste a dataset and get honest descriptive statistics: centre, spread, quartiles, outliers and a histogram.",
+      "file": "apps/10-statslab.html",
+      "storage_key": "wave5-statslab",
+      "optional_api": null,
+      "features": [
+        "Mean, median, mode, SD, variance, quartiles",
+        "IQR outlier detection with the actual values",
+        "Text histogram of the distribution",
+        "Works on pasted spreadsheet columns"
+      ]
+    },
+    {
+      "n": 11,
+      "slug": "orbitallab",
+      "name": "OrbitalLab",
+      "category": "Education · Chemistry",
+      "tagline": "Enter an atomic number and build its electron configuration shell by shell, with valence and period.",
+      "file": "apps/11-orbitallab.html",
+      "storage_key": "wave5-orbitallab",
+      "optional_api": null,
+      "features": [
+        "Aufbau filling order, shown step by step",
+        "Shell diagram (SVG) with electron counts",
+        "Valence electrons and period/group hints",
+        "All 118 elements by number or symbol"
+      ]
+    },
+    {
+      "n": 12,
+      "slug": "argumentmapper",
+      "name": "Argument Mapper",
+      "category": "Education · Critical thinking",
+      "tagline": "Map an essay's claims, evidence and counter-arguments, then spot weak links and fallacy bait.",
+      "file": "apps/12-argumentmapper.html",
+      "storage_key": "wave5-argumentmapper",
+      "optional_api": null,
+      "features": [
+        "Claim / evidence / counter balance score",
+        "Weakest-link detection",
+        "Fallacy keyword scan with explanations",
+        "Structure checklist for the rewrite"
+      ]
+    },
+    {
+      "n": 13,
+      "slug": "shadowinglab",
+      "name": "Shadowing Lab",
+      "category": "Education · Languages",
+      "tagline": "Listen, repeat, and measure exactly which words you missed — word-error-rate scoring for speaking practice.",
+      "file": "apps/13-shadowinglab.html",
+      "storage_key": "wave5-shadowinglab",
+      "optional_api": null,
+      "features": [
+        "Text-to-speech playback at your speed",
+        "Word-level alignment: hits, misses, extras",
+        "Optional speech recognition (browser permitting)",
+        "Accuracy trend across saved attempts"
+      ]
+    },
+    {
+      "n": 14,
+      "slug": "eartrainer",
+      "name": "Ear Trainer",
+      "category": "Education · Music",
+      "tagline": "Train interval recognition with real synthesized tones, frequency ratios and a scored quiz.",
+      "file": "apps/14-eartrainer.html",
+      "storage_key": "wave5-eartrainer",
+      "optional_api": null,
+      "features": [
+        "All 12 intervals with ratios and mnemonics",
+        "Playable tones (WebAudio, offline)",
+        "Scored quiz with streak tracking",
+        "Frequency maths for any base note"
+      ]
+    },
+    {
+      "n": 15,
+      "slug": "algovisualizer",
+      "name": "Algo Visualizer",
+      "category": "Education · Computer science",
+      "tagline": "Watch bubble sort and binary search think — every comparison and swap counted, step by step.",
+      "file": "apps/15-algovisualizer.html",
+      "storage_key": "wave5-algovisualizer",
+      "optional_api": null,
+      "features": [
+        "Bubble sort with comparison/swap counters",
+        "Binary search probe trace",
+        "Canvas bar animation",
+        "Complexity explained from your own data"
+      ]
+    },
+    {
+      "n": 16,
+      "slug": "errorlog",
+      "name": "Exam Error Log",
+      "category": "Education · Study skills",
+      "tagline": "Turn marked work into a system: classify mistakes, rank what to fix first, and schedule spaced redos.",
+      "file": "apps/16-errorlog.html",
+      "storage_key": "wave5-errorlog",
+      "optional_api": null,
+      "features": [
+        "Error taxonomy (concept / careless / method / time)",
+        "Priority score = frequency × marks lost",
+        "Spaced redo schedule (1-3-7-14 days)",
+        "Marks-recoverable estimate"
+      ]
+    },
+    {
+      "n": 17,
+      "slug": "audiotrim",
+      "name": "AudioTrim Studio",
+      "category": "Creator · Audio",
+      "tagline": "Load a recording, see its waveform, trim and fade it, and export a clean WAV — all on your device.",
+      "file": "apps/17-audiotrim.html",
+      "storage_key": "wave5-audiotrim",
+      "optional_api": null,
+      "features": [
+        "Real waveform from your audio file (WebAudio)",
+        "Trim + fade maths with file-size estimate",
+        "WAV export of the trimmed clip",
+        "Nothing is uploaded, ever"
+      ]
+    },
+    {
+      "n": 18,
+      "slug": "subtitlestudio",
+      "name": "Subtitle Studio",
+      "category": "Creator · Video",
+      "tagline": "Parse, shift, check and re-export SRT subtitles — reading-speed warnings included.",
+      "file": "apps/18-subtitlestudio.html",
+      "storage_key": "wave5-subtitlestudio",
+      "optional_api": null,
+      "features": [
+        "Real SRT parser and re-exporter",
+        "Shift all cues by milliseconds",
+        "Characters-per-second readability check",
+        "Overlap and gap detection"
+      ]
+    },
+    {
+      "n": 19,
+      "slug": "thumbnaillab",
+      "name": "Thumbnail Lab",
+      "category": "Creator · Video",
+      "tagline": "Design a readable video thumbnail: contrast-checked text, safe zones and one-click PNG export.",
+      "file": "apps/19-thumbnaillab.html",
+      "storage_key": "wave5-thumbnaillab",
+      "optional_api": null,
+      "features": [
+        "1280×720 canvas with safe-zone guides",
+        "WCAG contrast check for your text",
+        "Word-count readability score",
+        "PNG export, no watermark"
+      ]
+    },
+    {
+      "n": 20,
+      "slug": "brandkitboard",
+      "name": "Brand Kit Board",
+      "category": "Creator · Branding",
+      "tagline": "Turn three colours into a mini brand system: tints, shades, contrast pairs and ready CSS variables.",
+      "file": "apps/20-brandkitboard.html",
+      "storage_key": "wave5-brandkitboard",
+      "optional_api": null,
+      "features": [
+        "Tint/shade scales from your base colours",
+        "Accessible text/background pair finder",
+        "CSS variables + design-token JSON export",
+        "One-page brand board to print"
+      ]
+    },
+    {
+      "n": 21,
+      "slug": "podcastchapters",
+      "name": "Podcast Chapters",
+      "category": "Creator · Podcasting",
+      "tagline": "Build episode chapters with durations, validate timestamps and export Podcasting 2.0 chapter JSON.",
+      "file": "apps/21-podcastchapters.html",
+      "storage_key": "wave5-podcastchapters",
+      "optional_api": null,
+      "features": [
+        "Chapter durations and share of episode",
+        "Timestamp validation (order, gaps)",
+        "Podcasting 2.0 JSON export",
+        "Show-notes text generator"
+      ]
+    },
+    {
+      "n": 22,
+      "slug": "iconforge",
+      "name": "Icon Forge",
+      "category": "Creator · Icons",
+      "tagline": "Draw a crisp 12×12 icon on a grid, check its symmetry, and export clean production SVG.",
+      "file": "apps/22-iconforge.html",
+      "storage_key": "wave5-iconforge",
+      "optional_api": null,
+      "features": [
+        "Click-to-draw pixel grid with mirror mode",
+        "Symmetry and coverage analysis",
+        "Optimised SVG path export (merged runs)",
+        "PNG export at 512px"
+      ]
+    },
+    {
+      "n": 23,
+      "slug": "photobatch",
+      "name": "Photo Batch Resizer",
+      "category": "Creator · Photo",
+      "tagline": "Resize and compress a whole batch of photos locally — with exact output sizes before you commit.",
+      "file": "apps/23-photobatch.html",
+      "storage_key": "wave5-photobatch",
+      "optional_api": null,
+      "features": [
+        "Batch resize with aspect preserved",
+        "JPEG quality control + size estimate",
+        "Per-file download, originals untouched",
+        "No upload, no watermark, no account"
+      ]
+    },
+    {
+      "n": 24,
+      "slug": "teleprompter",
+      "name": "Teleprompter Pro",
+      "category": "Creator · Video",
+      "tagline": "Turn a script into a smooth scrolling prompter timed to your speaking speed, with mirror mode.",
+      "file": "apps/24-teleprompter.html",
+      "storage_key": "wave5-teleprompter",
+      "optional_api": null,
+      "features": [
+        "Words-per-minute timing, exact duration",
+        "Auto-scroll prompter with pause",
+        "Mirror mode for beam-splitter rigs",
+        "Reading-position progress bar"
+      ]
+    },
+    {
+      "n": 25,
+      "slug": "decisionmatrix",
+      "name": "Decision Matrix",
+      "category": "Productivity · Decisions",
+      "tagline": "Weighted scoring for hard choices — with a sensitivity check that shows how fragile the winner is.",
+      "file": "apps/25-decisionmatrix.html",
+      "storage_key": "wave5-decisionmatrix",
+      "optional_api": null,
+      "features": [
+        "Criteria weights normalised automatically",
+        "Ranked options with per-criterion breakdown",
+        "Sensitivity: points needed to flip the result",
+        "Exportable rationale for stakeholders"
+      ]
+    },
+    {
+      "n": 26,
+      "slug": "criticalpath",
+      "name": "Critical Path Planner",
+      "category": "Productivity · Projects",
+      "tagline": "Real CPM scheduling: earliest starts, slack per task, and the critical path that decides your deadline.",
+      "file": "apps/26-criticalpath.html",
+      "storage_key": "wave5-criticalpath",
+      "optional_api": null,
+      "features": [
+        "Dependency graph with cycle detection",
+        "Forward + backward pass (ES/EF/LS/LF)",
+        "Slack per task, critical path highlighted",
+        "What-if: change a duration, see the deadline move"
+      ]
+    },
+    {
+      "n": 27,
+      "slug": "energyplanner",
+      "name": "Energy Planner",
+      "category": "Productivity · Planning",
+      "tagline": "Schedule tasks into the day by energy, not just time — deep work when you're sharp, admin when you're not.",
+      "file": "apps/27-energyplanner.html",
+      "storage_key": "wave5-energyplanner",
+      "optional_api": null,
+      "features": [
+        "Energy-aware greedy assignment",
+        "Unplaced tasks flagged with reasons",
+        "Day timeline with load per block",
+        "Mismatch warnings (hard task, low energy)"
+      ]
+    },
+    {
+      "n": 28,
+      "slug": "okrcompass",
+      "name": "OKR Compass",
+      "category": "Productivity · Goals",
+      "tagline": "Track objectives and key results with weighted progress, confidence and the pace needed to land on time.",
+      "file": "apps/28-okrcompass.html",
+      "storage_key": "wave5-okrcompass",
+      "optional_api": null,
+      "features": [
+        "Weighted KR progress per objective",
+        "Pace-needed vs pace-so-far",
+        "Confidence-adjusted forecast",
+        "At-risk flags before it's too late"
+      ]
+    },
+    {
+      "n": 29,
+      "slug": "riskregister",
+      "name": "Risk Register",
+      "category": "Productivity · Risk",
+      "tagline": "Score project risks on a 5×5 matrix, price the exposure, and check whether mitigations pay for themselves.",
+      "file": "apps/29-riskregister.html",
+      "storage_key": "wave5-riskregister",
+      "optional_api": null,
+      "features": [
+        "Probability × impact scoring with heat bands",
+        "Expected-cost exposure in currency",
+        "Mitigation ROI per risk",
+        "Top-risks briefing view"
+      ]
+    },
+    {
+      "n": 30,
+      "slug": "raciboard",
+      "name": "RACI Board",
+      "category": "Productivity · Teams",
+      "tagline": "Check who is Responsible, Accountable, Consulted and Informed — and catch overloaded people and ownerless tasks.",
+      "file": "apps/30-raciboard.html",
+      "storage_key": "wave5-raciboard",
+      "optional_api": null,
+      "features": [
+        "RACI validation (exactly one A per task)",
+        "Workload count per person",
+        "Overload and single-point-of-failure flags",
+        "Clean responsibility table to share"
+      ]
+    },
+    {
+      "n": 31,
+      "slug": "deepworkanalytics",
+      "name": "Deep Work Analytics",
+      "category": "Productivity · Focus",
+      "tagline": "Measure real focus: effective minutes after interruption costs, session quality and weekly trend.",
+      "file": "apps/31-deepworkanalytics.html",
+      "storage_key": "wave5-deepworkanalytics",
+      "optional_api": null,
+      "features": [
+        "Interruption cost model (refocus penalty)",
+        "Effective vs clock minutes",
+        "Best session length from your data",
+        "Trend across logged days"
+      ]
+    },
+    {
+      "n": 32,
+      "slug": "clausechecker",
+      "name": "Clause Checker",
+      "category": "Productivity · Contracts",
+      "tagline": "Paste contract text and get plain-language flags for the clauses that usually bite — plus questions to ask.",
+      "file": "apps/32-clausechecker.html",
+      "storage_key": "wave5-clausechecker",
+      "optional_api": null,
+      "features": [
+        "Red-flag clause scanner (auto-renew, penalties…)",
+        "Readability score of the document",
+        "Question list generated from what was found",
+        "Runs locally — contracts never leave your device"
+      ]
+    },
+    {
+      "n": 33,
+      "slug": "easyreadstudio",
+      "name": "EasyRead Studio",
+      "category": "Accessibility · Plain language",
+      "tagline": "Make text genuinely easier to read: reading-ease score, long-sentence finder and a large-print preview.",
+      "file": "apps/33-easyreadstudio.html",
+      "storage_key": "wave5-easyreadstudio",
+      "optional_api": null,
+      "features": [
+        "Flesch reading-ease estimate",
+        "Sentences over 20 words highlighted",
+        "Passive-voice and jargon counters",
+        "Adjustable large-print preview + speech"
+      ]
+    },
+    {
+      "n": 34,
+      "slug": "colorvisionsim",
+      "name": "Colour Vision Simulator",
+      "category": "Accessibility · Colour",
+      "tagline": "See your palette through deuteranopia, protanopia and tritanopia — and find colours that collide.",
+      "file": "apps/34-colorvisionsim.html",
+      "storage_key": "wave5-colorvisionsim",
+      "optional_api": null,
+      "features": [
+        "Matrix-based colour-vision simulation",
+        "Confusable-pair detection with distances",
+        "Before/after swatch comparison",
+        "Fix suggestions: add labels, icons, patterns"
+      ]
+    },
+    {
+      "n": 35,
+      "slug": "captionquality",
+      "name": "Caption Quality Checker",
+      "category": "Accessibility · Captions",
+      "tagline": "Audit captions against broadcast-style rules: reading speed, line length, duration and gaps.",
+      "file": "apps/35-captionquality.html",
+      "storage_key": "wave5-captionquality",
+      "optional_api": null,
+      "features": [
+        "CPS and words-per-minute per cue",
+        "Line-length and duration rules",
+        "Pass rate with worst offenders first",
+        "Fix list you can apply in your editor"
+      ]
+    },
+    {
+      "n": 36,
+      "slug": "keyboardnavaudit",
+      "name": "Keyboard Nav Audit",
+      "category": "Accessibility · Web",
+      "tagline": "Paste HTML and audit its keyboard journey: focus order, tabindex traps, missing labels and alt text.",
+      "file": "apps/36-keyboardnavaudit.html",
+      "storage_key": "wave5-keyboardnavaudit",
+      "optional_api": null,
+      "features": [
+        "Focusable-element inventory in tab order",
+        "Positive-tabindex and click-only div detection",
+        "Label / alt / heading checks",
+        "Score with a fix list"
+      ]
+    },
+    {
+      "n": 37,
+      "slug": "fingerspelling",
+      "name": "Fingerspelling Trainer",
+      "category": "Accessibility · Sign language",
+      "tagline": "Learn the manual alphabet with handshape descriptions, word drills and a scored letter quiz.",
+      "file": "apps/37-fingerspelling.html",
+      "storage_key": "wave5-fingerspelling",
+      "optional_api": null,
+      "features": [
+        "A–Z handshape mnemonics (ASL alphabet)",
+        "Word-to-letters breakdown",
+        "Scored quiz: description → letter",
+        "Honest scope: alphabet only, not full sign language"
+      ]
+    },
+    {
+      "n": 38,
+      "slug": "accessibledoc",
+      "name": "Accessible Doc Converter",
+      "category": "Accessibility · Documents",
+      "tagline": "Convert Markdown into semantic, screen-reader-friendly HTML with a table of contents and structure checks.",
+      "file": "apps/38-accessibledoc.html",
+      "storage_key": "wave5-accessibledoc",
+      "optional_api": null,
+      "features": [
+        "Semantic HTML (headings, lists, landmarks)",
+        "Automatic linked table of contents",
+        "Heading-order and alt-text validation",
+        "Downloadable standalone .html file"
+      ]
+    },
+    {
+      "n": 39,
+      "slug": "sensoryplanner",
+      "name": "Sensory-Friendly Planner",
+      "category": "Accessibility · Neurodiversity",
+      "tagline": "Budget the day's sensory load like energy: spot overload windows and place recovery breaks before them.",
+      "file": "apps/39-sensoryplanner.html",
+      "storage_key": "wave5-sensoryplanner",
+      "optional_api": null,
+      "features": [
+        "Sensory-load curve across the day",
+        "Overload window detection",
+        "Recovery-break placement suggestions",
+        "Load budget you set yourself"
+      ]
+    },
+    {
+      "n": 40,
+      "slug": "voicepad",
+      "name": "Voice Control Pad",
+      "category": "Accessibility · Voice & motor",
+      "tagline": "Big-target command pad with speech output and optional voice input — built for hands-free moments.",
+      "file": "apps/40-voicepad.html",
+      "storage_key": "wave5-voicepad",
+      "optional_api": null,
+      "features": [
+        "Extra-large touch targets (motor-friendly)",
+        "Tap-to-speak phrases (text-to-speech)",
+        "Optional voice commands with fuzzy matching",
+        "Custom phrase board, saved locally"
+      ]
+    }
+  ]
+}
