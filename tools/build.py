@@ -112,7 +112,7 @@ rows = "\n".join(
     for a in manifest_apps)
 readme = f"""# Wave 5 — Health · Education · Creator · Productivity · Accessibility
 
-40 free, MIT-licensed, anonymised single-file web apps. Each app is one
+40 free, anonymised single-file web apps. Each app is one
 self-contained HTML file: no build step, no CDN, no account, no tracking.
 Open `index.html` for the searchable catalogue, or open any file in `apps/`
 directly from disk (`file://`) — everything works offline.
@@ -199,7 +199,7 @@ with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
 
 licence = """MIT License
 
-Copyright (c) 2026 Wave 5 contributors
+Copyright (c) 2026 M1000coder
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
